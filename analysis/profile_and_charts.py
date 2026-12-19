@@ -1,13 +1,4 @@
-"""
-Profile the raw crop dataset and generate the charts used in the README.
 
-It mirrors the cleaning rules in sql/05_clean_view.sql so the numbers can be
-cross-checked against what Snowflake returns.
-
-Run from the repo root:
-    pip install -r requirements.txt
-    python analysis/profile_and_charts.py
-"""
 from pathlib import Path
 
 import matplotlib
